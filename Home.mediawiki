@@ -1,1 +1,3 @@
 Welcome to the legendsland.github.io wiki!
+[[wiki]]
+[[aa]]
